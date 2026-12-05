@@ -45,5 +45,4 @@ That tooling is badly underbuilt.
 ## 📫 Reach me
 
 [LinkedIn](https://linkedin.com/in/kltukei) ·
-[Email](mailto:Lionel.tukei@gmail.com) ·
 [Google Scholar](https://scholar.google.com/citations?user=0XDjfKkAAAAJ&hl=en)
