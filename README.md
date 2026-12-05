@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Lionel
+# Hi, I'm Lionel
 
-*PhD student in Bioengineering, University of Washington · [Imoukhuede Lab](https://sites.bioe.uw.edu/imoukhuede/) · expected 2027*
+*PhD Candidate in Bioengineering, University of Washington · [Imoukhuede Lab](https://sites.bioe.uw.edu/imoukhuede/) · expected 2027*
 
 I build computational models of oxytocin receptor (OXTR) signaling, from literature-scale parameter
 synthesis through mechanistic simulation to generative ligand design.
